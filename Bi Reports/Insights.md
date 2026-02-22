@@ -6,7 +6,7 @@
 
 ## 🔹 KPI Snapshot
 
-![Executive Summary KPIs](images/executive_summary.png)
+![Executive Summary KPIs](../Screenshots/Insights.png)
 
 | Metric            | Value   |
 | ----------------- | ------- |
@@ -20,7 +20,7 @@
 
 ## 🟢 Revenue & Profitability Analysis
 
-![Revenue & Profitability Dashboard](images/revenue_profitability.png)
+![Revenue & Profitability Dashboard](../Screenshots/Revenue%20&%20Profit.png)
 
 ### Key Insights
 
@@ -33,7 +33,7 @@
 
 ## 🔵 Customer Usage Behavior
 
-![Customer Usage Dashboard](images/customer_usage.png)
+![Customer Usage Dashboard](../Screenshots/Custoemer%20Usage%20Behavior.png)
 
 ### Key Insights
 
@@ -46,7 +46,7 @@
 
 ## 🔴 Churn & Retention Analysis
 
-![Churn & Retention Dashboard](images/churn_retention.png)
+![Churn & Retention Dashboard](../Screenshots/Churn%20&%20Retention.png)
 
 ### Key Insights
 
